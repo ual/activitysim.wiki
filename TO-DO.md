@@ -1,4 +1,4 @@
-## TO DO:
+## Work in progress:
 
 - [ ] fix tour sequencing errors in plan generation due to trips with shared departure hours
 - [ ] clean up auto_ownership and tour_mode_choice calibration notebooks

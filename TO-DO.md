@@ -19,3 +19,5 @@
 - [x] ~~Improve activity_plans.py~~
    - [x] ~~move to `models/` dir (now **generate_beam_plans.py**)~~
    - [x] ~~preserve home coords from higher res urbansim data~~
+- [ ] Docker/PILATES development
+   - [ ] parameterize household sample size at runtime
